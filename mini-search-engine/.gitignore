@@ -1,0 +1,15 @@
+.env
+.DS_Store
+*.log
+/tmp
+.idea/
+.vscode/
+node_modules/
+Gemfile.lock
+.ruby-version
+.ruby-gemset
+.byebug_history
+.env.*
+!.env.example
+*.sqlite3
+*.db
